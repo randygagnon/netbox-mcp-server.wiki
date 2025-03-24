@@ -8,6 +8,7 @@ Welcome to the NetBox MCP Server documentation! This server implements the [Mode
 - [Configuration](Configuration)
 - [Usage Examples](Usage-Examples)
 - [API Reference](API-Reference)
+- [Cursor AI Integration](Cursor-AI-Integration)
 - [Development Guide](Development-Guide)
 - [Troubleshooting](Troubleshooting)
 
