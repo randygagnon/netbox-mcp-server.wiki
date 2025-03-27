@@ -134,6 +134,69 @@ This guide provides practical examples of using the NetBox MCP Server with vario
    - Security group assignments
    ```
 
+## Write Operations
+
+### Creating Objects
+
+1. **Create a new device**
+   ```text
+   Create a new device called "app-server-05" with device type "R640 Server", role "Application Server", and site "NYC"
+   ```
+
+2. **Add an IP address**
+   ```text
+   Add IP address 192.168.100.25/24 with description "New application server" and status "active"
+   ```
+
+3. **Create a new VLAN**
+   ```text
+   Create VLAN 200 named "Dev Environment" in VLAN group "Office" with status "active"
+   ```
+
+### Updating Objects
+
+1. **Update device status**
+   ```text
+   Change the status of device "core-switch-01" to "maintenance"
+   ```
+
+2. **Modify IP address description**
+   ```text
+   Update the description of IP 10.0.0.1/24 to "Primary Gateway"
+   ```
+
+3. **Add tags to devices**
+   ```text
+   Add tags "migration" and "2023-upgrade" to all devices in the London datacenter
+   ```
+
+### Deleting Objects
+
+1. **Remove a decommissioned device**
+   ```text
+   Delete device "old-server-03" from NetBox
+   ```
+
+2. **Clean up unused IP addresses**
+   ```text
+   Remove all IP addresses in prefix 192.168.50.0/24
+   ```
+
+### Bulk Operations
+
+1. **Create multiple IP addresses**
+   ```text
+   Create the following IP addresses in NetBox:
+   - 10.10.10.1/24 with description "Router"
+   - 10.10.10.2/24 with description "Core Switch"
+   - 10.10.10.3/24 with description "Firewall"
+   ```
+
+2. **Update status of multiple devices**
+   ```text
+   Change the status of all devices in rack R101 to "active"
+   ```
+
 ## Best Practices
 
 1. **Be Specific**

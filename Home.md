@@ -16,10 +16,11 @@ Welcome to the NetBox MCP Server documentation! This server implements the [Mode
 
 The NetBox MCP Server provides a bridge between Large Language Models (LLMs) and your NetBox instance, allowing natural language interactions with your network infrastructure data. It supports:
 
-- Read-only access to all core NetBox objects
+- Full read/write access to all core NetBox objects
 - Global search functionality
 - Detailed object retrieval
 - Comprehensive filtering capabilities
+- Create, update, and delete operations
 
 ## Key Features
 
@@ -38,7 +39,7 @@ The NetBox MCP Server provides a bridge between Large Language Models (LLMs) and
    - Wireless
 
 3. **Security**
-   - Read-only API access
+   - Configurable read-only or read-write API access
    - Token-based authentication
    - SSL verification support
 
